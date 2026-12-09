@@ -2,6 +2,8 @@
 langchain
 langchain-core
 langchain-community
+langchain-groq
+langchain-google-genai
 
 # GenAI and GROQ API
 google-genai
