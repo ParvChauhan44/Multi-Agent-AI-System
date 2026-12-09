@@ -4,7 +4,7 @@ langchain-core
 langchain-community
 langchain-agents
 
-# GenAI and GROQ
+# GenAI and GROQ API
 google-genai
 groq
 
